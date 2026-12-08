@@ -1,0 +1,48 @@
+# Blessings SMP configuration
+
+reroll:
+  # Chance (0.0 - 1.0) that a reroll gives a curse. Default 3%.
+  curse-chance: 0.03
+  # Allow /blessings reroll. Set to false to make the craftable Reroll Totem the ONLY way to reroll.
+  command-enabled: true
+  # Optional item cost for the /blessings reroll command (the Reroll Totem is never charged extra).
+  # Rerolls have no cooldown. Set amount to 0 for free command rerolls.
+  cost:
+    material: DIAMOND
+    amount: 0
+
+# Lifeblood blessing: regeneration after every kill.
+lifeblood:
+  regen-seconds: 15
+  regen-amplifier: 0      # 0 = Regeneration I
+
+# Phantom blessing: permanent invisibility, plus full invisibility (armor and items hidden)
+# when you fall below the threshold.
+phantom:
+  threshold-hearts: 5
+  duration-seconds: 15
+  cooldown-seconds: 120
+  hide-nametag: true
+
+# Bloodthirst curse: every kill grants permanent hearts until you die or the curse is removed.
+bloodthirst:
+  hearts-per-kill: 1
+  max-hearts: 20            # total max health cap, in hearts
+  player-kills-only: true   # false = mob kills count too
+
+# Action bar line above the hotbar showing your two slots (blessing, curse or empty).
+actionbar:
+  enabled: true
+  interval-ticks: 20
+
+# Blessing items dropped when a killer's slots are full.
+dropped-blessings:
+  glow: true
+  never-despawn: true
+
+# Icon resource pack (see README). Host Blessings-ResourcePack.zip somewhere and fill these in,
+# or set the same values in server.properties instead. Leave blank to skip.
+resource-pack:
+  url: ""
+  sha1: ""
+  force: false

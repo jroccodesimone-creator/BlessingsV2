@@ -1,0 +1,20 @@
+name: Blessings
+version: '${project.version}'
+main: dev.blessings.BlessingsPlugin
+api-version: '1.21'
+description: Blessings SMP - 12 blessings, 3 curses, stealing, withdrawing and trading.
+commands:
+  blessings:
+    description: Manage your blessings and curses.
+    aliases: [bl, blessing]
+    usage: /<command> [info|list|withdraw|swap|reroll|admin]
+permissions:
+  blessings.use:
+    description: Use the /blessings command.
+    default: true
+  blessings.admin:
+    description: Use /blessings admin.
+    default: op
+  blessings.reroll.bypass:
+    description: Ignore the optional reroll item cost.
+    default: op
